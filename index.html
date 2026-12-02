@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Markmap · Markdown 思维导图</title>
+  <link rel="stylesheet" href="workspace.css">
+  <script defer src="vendor/d3.min.js"></script>
+  <script defer src="vendor/markmap-lib.js"></script>
+  <script defer src="vendor/markmap-view.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Markdown 思维导图</h1>
+    <p>粘贴带标题和列表的 Markdown，按 Ctrl + Enter 更新导图。</p>
+    <div class="workspace">
+      <section class="panel" aria-label="编辑">
+        <label for="source">Markdown</label>
+        <textarea id="source" spellcheck="false"># 化工复习计划
+## 化工原理
+- 传热与换热
+- 传质与精馏
+## 专业英语
+- 术语卡片
+- 论文摘要练习
+## 每周复盘
+- 标记错题
+- 重新安排复习</textarea>
+        <div class="bar"><button id="render" class="primary">更新导图</button><button id="fit">适应窗口</button></div>
+      </section>
+      <section class="panel" aria-label="预览">
+        <span class="label">导图预览</span>
+        <svg id="mindmap" class="map-frame" aria-label="交互式思维导图"></svg>
+        <output id="status" class="status" aria-live="polite"></output>
+      </section>
+    </div>
+    <footer><a href="https://github.com/DHLSPACE/markmap">Markmap 源码</a> · <a href="LICENSE">许可证</a></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Upstream: https://github.com/markmap/markmap
+Source snapshot: https://github.com/DHLSPACE/markmap/tree/f5c2f161f2ad1d02da48a5fedfe3a0fc0cf9e772
+Source license: MIT
+Browser packages: markmap-lib@0.18.13, markmap-view@0.18.13, d3@7.9.0.
+This distribution adds a Chinese-language editor for Markdown headings and lists.
